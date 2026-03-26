@@ -1,0 +1,16 @@
+# 密钥与本地配置（禁止提交）
+.env
+
+# 数据库
+alify.db
+alify.db-shm
+alify.db-wal
+
+# 分析输出（含用户数据）
+output/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
